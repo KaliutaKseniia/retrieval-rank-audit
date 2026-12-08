@@ -1,0 +1,10 @@
+[
+  {"id":"en-01","slice":"en","text":"My door PIN stopped working. Where do I reset it?","grades":{"door-pin":3,"front-desk":1}},
+  {"id":"en-02","slice":"en","text":"Can I move my room reservation to Friday?","grades":{"reschedule":3,"cancel":1}},
+  {"id":"en-03","slice":"en","text":"A visitor is joining my meeting. How do they check in?","grades":{"guest-pass":3,"front-desk":1}},
+  {"id":"en-04","slice":"en","text":"How do I join the coworking Wi-Fi?","grades":{"wifi":3}},
+  {"id":"ru-01","slice":"ru","text":"Код от двери перестал работать. Где его сбросить?","grades":{"door-pin":3,"front-desk":1}},
+  {"id":"ru-02","slice":"ru","text":"Можно перенести бронь переговорной на пятницу?","grades":{"reschedule":3,"cancel":1}},
+  {"id":"ru-03","slice":"ru","text":"Как оформить пропуск для гостя на встречу?","grades":{"guest-pass":3,"front-desk":1}},
+  {"id":"ru-04","slice":"ru","text":"Как подключиться к Wi-Fi в коворкинге?","grades":{"wifi":3}}
+]

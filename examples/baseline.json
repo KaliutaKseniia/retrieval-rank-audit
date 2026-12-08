@@ -1,0 +1,10 @@
+{
+  "en-01": ["wifi", "front-desk", "door-pin"],
+  "en-02": ["receipt", "cancel", "guest-pass"],
+  "en-03": ["wifi", "quiet-hours", "front-desk"],
+  "en-04": ["wifi", "door-pin", "front-desk"],
+  "ru-01": ["door-pin", "front-desk", "wifi"],
+  "ru-02": ["reschedule", "cancel", "receipt"],
+  "ru-03": ["guest-pass", "front-desk", "wifi"],
+  "ru-04": ["wifi", "front-desk", "door-pin"]
+}
