@@ -1,0 +1,17 @@
+{
+  "name": "retrieval-rank-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare two ranked retrieval runs against graded relevance judgments.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "demo": "npm run build --silent && node dist/cli.js examples/judgments.json examples/baseline.json examples/candidate.json --k 3"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  }
+}
